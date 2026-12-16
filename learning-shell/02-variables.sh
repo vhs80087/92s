@@ -1,6 +1,6 @@
 #!/bin/bash
 
-NAME="Venu"
+NAME="sahasvi bay"
 COURSE="AWS DevOps"
 
 echo "Hello $NAME"
